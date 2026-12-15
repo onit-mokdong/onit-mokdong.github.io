@@ -199,29 +199,32 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
 .hero{
   position:relative;min-height:min(94svh,880px);
   display:flex;flex-direction:column;justify-content:flex-end;
-  padding:calc(var(--header-h) + 60px) 0 0;
+  padding:calc(var(--header-h) + 40px) 0 28px;
   background:#181510;color:#fff;isolation:isolate;overflow:hidden;
 }
 .hero-media{position:absolute;inset:0;z-index:-2}
 .hero-media picture{display:block;width:100%;height:100%}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:0% 45%;transform:scale(1.02)}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.02);filter:brightness(1.12) contrast(1.05) saturate(1.14)}
 .hero::after{
   content:"";position:absolute;inset:0;z-index:-1;
   background:
-    linear-gradient(100deg,rgba(20,17,12,.95) 0%,rgba(20,17,12,.88) 40%,rgba(20,17,12,.58) 55%,rgba(20,17,12,.14) 74%,rgba(20,17,12,.30) 100%),
-    linear-gradient(0deg,rgba(20,17,12,.85) 0%,rgba(20,17,12,0) 42%);
+    linear-gradient(100deg,rgba(38,28,20,0.5) 0%, rgba(38,28,20,0.36) 38%, rgba(38,28,20,0.12) 58%, rgba(38,28,20,0) 72%, rgba(38,28,20,0) 100%),
+    linear-gradient(0deg,rgba(28,22,18,0.46) 0%,rgba(28,22,18,0) 44%),
+    linear-gradient(0deg,rgba(28,22,18,0.14) 0%,rgba(28,22,18,0) 17%),
+    radial-gradient(52% 74% at 2% 52%,rgba(30,22,16,0.2),rgba(30,22,16,0.08) 58%,rgba(30,22,16,0) 80%);
 }
-.hero-inner{padding-bottom:46px;max-width:680px;margin-inline-start:max(22px,calc((100% - var(--wrap)) / 2))}
+.hero-inner{padding-bottom:34px;max-width:680px;margin-inline-start:max(22px,calc((100% - var(--wrap)) / 2))}
 .eyebrow{
   display:inline-flex;align-items:center;gap:12px;
   font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--gold-light);margin-bottom:22px;
+  color:#F0DBAD;margin-bottom:18px;
+  text-shadow:0 1px 2px rgba(10,7,4,.50),0 1px 12px rgba(10,7,4,.55);
 }
 .eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,var(--gold-light),transparent)}
 .hero h1{
   font-size:clamp(2.15rem,5.1vw,4.15rem);
   line-height:1.16;letter-spacing:-.045em;font-weight:800;
-  text-shadow:0 2px 30px rgba(0,0,0,.25);
+  text-shadow:0 2px 30px rgba(10,7,4,.55),0 1px 3px rgba(10,7,4,.28);
 }
 .hero h1 .accent{
   color:var(--orange);position:relative;display:inline-block;
@@ -231,25 +234,27 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
   background:linear-gradient(90deg,rgba(255,147,0,.85),rgba(255,147,0,.15));
   border-radius:2px;
 }
-.hero-sub{margin-top:22px;font-size:clamp(15px,1.6vw,17.5px);color:rgba(255,255,255,.86);max-width:56ch;font-weight:400;line-height:1.85}
-.hero-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.hero-sub{margin-top:18px;font-size:clamp(15px,1.6vw,17.5px);color:rgba(255,255,255,.95);max-width:56ch;font-weight:500;line-height:1.85;text-shadow:0 1px 2px rgba(14,10,6,.55),0 1px 14px rgba(14,10,6,.55)}
+.hero-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
 .chip{
   display:inline-flex;align-items:center;gap:8px;
   font-size:13px;font-weight:600;color:#fff;
   padding:8px 15px;border-radius:999px;
-  border:1px solid rgba(255,255,255,.30);background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.42);background:rgba(26,19,14,.26);
   backdrop-filter:blur(6px);
 }
 .chip svg{flex:none;color:var(--gold-light)}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .btn-ghost{background:rgba(26,19,14,.26);border-color:rgba(255,255,255,.62);text-shadow:0 1px 2px rgba(14,10,6,.45)}
+.hero .btn-ghost:hover{background:rgba(26,19,14,.38)}
 .hero-cta .btn{padding:15px 30px;font-size:15px}
 .hero-strip{
   border-top:1px solid rgba(255,255,255,.20);
-  display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-block:22px;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-block:18px;
 }
 .hero-strip div{display:flex;flex-direction:column;gap:2px}
-.hero-strip strong{font-size:15.5px;font-weight:700;letter-spacing:-.02em}
-.hero-strip span{font-size:12.5px;color:rgba(255,255,255,.62);letter-spacing:.02em}
+.hero-strip strong{font-size:15.5px;font-weight:700;letter-spacing:-.02em;text-shadow:0 1px 2px rgba(12,9,5,.45)}
+.hero-strip span{font-size:12.5px;color:rgba(255,255,255,.80);letter-spacing:.02em;text-shadow:0 1px 2px rgba(12,9,5,.40)}
 
 /* ---------- shared section bits ---------- */
 .section{padding:clamp(72px,9vw,124px) 0}
@@ -574,8 +579,8 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
   .hero{min-height:auto;padding-top:calc(var(--header-h) + 84px);padding-bottom:0}
   .hero::after{
     background:
-      linear-gradient(180deg,rgba(16,14,10,.42) 0%,rgba(16,14,10,.66) 30%,rgba(16,14,10,.86) 62%,rgba(16,14,10,.94) 100%),
-      linear-gradient(100deg,rgba(16,14,10,.30),rgba(16,14,10,0) 60%);
+      linear-gradient(180deg,rgba(30,23,17,.34) 0%,rgba(30,23,17,.60) 32%,rgba(30,23,17,.82) 64%,rgba(30,23,17,.90) 100%),
+      linear-gradient(100deg,rgba(30,23,17,.26),rgba(30,23,17,0) 60%);
   }
   .hero-media img{object-position:50% 58%}
   .hero-inner{padding-bottom:34px;margin-inline-start:auto}
@@ -867,9 +872,10 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
 .header.is-scrolled .brand-logo{width:38px;height:38px}
 .hero-slogan{
   margin-top:18px;font-family:var(--serif);font-size:clamp(15px,1.7vw,19px);
-  color:var(--gold-light);letter-spacing:.22em;font-weight:600;
+  color:#F8E9CB;letter-spacing:.22em;font-weight:600;
+  text-shadow:0 1px 2px rgba(16,11,7,.60),0 2px 16px rgba(16,11,7,.62);
 }
-.hero-slogan::before{content:"";display:inline-block;width:22px;height:1px;background:var(--gold-light);vertical-align:middle;margin-right:12px;opacity:.8}
+.hero-slogan::before{content:"";display:inline-block;width:22px;height:1px;background:#F8E9CB;vertical-align:middle;margin-right:12px;opacity:.85}
 .foot-slogan{display:block;font-style:normal;font-size:11.5px;letter-spacing:.14em;color:var(--gold-light);margin-top:5px;opacity:.9}
 
 @media (max-width:1080px){
@@ -955,8 +961,8 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
   <section class="hero">
     <div class="hero-media">
       <picture>
-        <source media="(max-width:900px)" srcset="assets/room-twin-window.jpg">
-        <img src="assets/hero-onit-sign.jpg" alt="온잇 공유오피스 목동역점 — 로비 벽의 골드 ONIT MOKDONG 사인과 초록 식물, 목동역 7번 출구 도보 1분" width="1280" height="960" fetchpriority="high">
+        <source media="(max-width:900px)" srcset="assets/hero-single-window.jpg">
+        <img src="assets/hero-single-window.jpg" alt="온잇 공유오피스 목동역점 — 창가 1인실 책상의 주황 양귀비 화병과 맥북, 시디즈 의자" width="2048" height="1536" fetchpriority="high">
       </picture>
     </div>
     <div class="wrap hero-inner">
