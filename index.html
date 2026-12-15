@@ -829,11 +829,17 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
 }
 .vflow em{font-style:normal;color:var(--gold-light);font-weight:700}
 
-.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .rev{
   background:#fff;border:1px solid var(--line);border-radius:18px;
-  padding:26px 24px 22px;display:flex;flex-direction:column;gap:13px;
+  padding:26px 26px 22px;display:flex;flex-direction:column;gap:13px;
   box-shadow:0 2px 10px rgba(33,30,26,.04);
+}
+.rev-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.rev-tag{
+  font-size:11.5px;font-weight:700;letter-spacing:.02em;color:var(--gold);
+  background:var(--cream);border:1px solid var(--line);border-radius:999px;
+  padding:5px 11px;line-height:1;white-space:nowrap;
 }
 .rev .stars{color:var(--orange);font-size:13px;letter-spacing:.14em;line-height:1}
 .rev blockquote{margin:0;font-size:14.4px;line-height:1.88;color:var(--charcoal-soft);letter-spacing:-.01em}
@@ -843,11 +849,6 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
 }
 .rev .who b{color:var(--ink);font-weight:700}
 .rev .who i{font-style:normal;color:var(--gold)}
-.rev-sum{
-  margin-top:24px;display:flex;flex-wrap:wrap;gap:9px 20px;align-items:center;
-  font-size:13.4px;color:var(--muted);
-}
-.rev-sum b{color:var(--ink);font-weight:800}
 .rev-note{margin-top:12px;font-size:12.4px;color:var(--muted);line-height:1.8}
 
 /* ---------- v4: 모바일 메뉴 보정 ---------- */
@@ -1291,35 +1292,47 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
         <div>
           <p class="kicker">Real Reviews</p>
           <h2 class="h2">실제로 이용한 분들의<br>후기</h2>
-          <p class="lead">온잇 목동역점의 네이버 예약·플레이스에 남겨진 방문자 리뷰입니다. 문의 전에 실제 이용 후기를 먼저 확인해 보세요.</p>
+          <p class="lead">상주 계약부터 비상주 상담, 단골 이용까지. 온잇 목동역점의 네이버 플레이스·예약에 실제로 남겨진 후기입니다. 문의 전에 먼저 확인해 보세요.</p>
         </div>
         <a class="btn btn-outline" href="https://m.place.naver.com/place/2029627474/review/visitor" target="_blank" rel="noopener" data-cta="reviews-more">네이버에서 후기 전체 보기</a>
       </div>
 
       <div class="rev-grid">
         <article class="rev reveal">
-          <p class="stars" aria-label="별점 5점">★★★★★</p>
-          <blockquote>1인실 고정석으로 예약했는데, 방이 넓고 쾌적해서 만족했습니다! 공용문에 비번이 걸려있고 또 1인실에도 비번이 있어서 보안도 철저하다고 느껴졌어요 ㅎㅎ 의자도 시디즈 제품이라 맘에들었고, 책상도 커서 일하기에 편했습니다. 콘센트도 4개라 넉넉했구요. 아참 방마다 에어컨이 있어서 편하게 온도조절 할 수 있더라구요! 다음에 또 올게요!!</blockquote>
-          <p class="who"><b>이상적 현실주의자63</b><i>네이버 예약 · 입주상담</i><span>2026.4.24</span></p>
+          <div class="rev-top">
+            <span class="rev-tag">상주 계약</span>
+            <p class="stars" aria-label="별점 5점">★★★★★</p>
+          </div>
+          <blockquote>인근 사무실에 비해 내부가 굉장히 깔끔하고 쾌적합니다. 각 방별 냉난방기 설치에 문도 슬라이드라 옆방 간섭도 없어서 마음에 드네요. 사장님도 친절하셔서 제 상황에 맞는 계약건을 진행해주셨습니다.</blockquote>
+          <p class="who"><b>hih654352</b><i>네이버 플레이스 · 상주사무실 상담</i></p>
         </article>
         <article class="rev reveal">
-          <p class="stars" aria-label="별점 5점">★★★★★</p>
-          <blockquote>아이 과외룸으로 항상 이용하는 곳입니다 시설 깨끗하고 비밀번호설정되어 있어 보완도 잘되어 있습니다 예약관련 문의사항도 바로바로 응대해 주셔서 불편함 없이 애용중입니다 앞으로도 쭉 이용할께요~</blockquote>
-          <p class="who"><b>sso****</b><i>네이버 예약 · 1인실 시간권</i><span>2026.4.28</span><span>44번째 방문</span></p>
+          <div class="rev-top">
+            <span class="rev-tag">비상주 → 상주 전환</span>
+            <p class="stars" aria-label="별점 5점">★★★★★</p>
+          </div>
+          <blockquote>목동역에서 2분 안에 거리고, 입구도 깔끔하고 방도 너무 이뻤어요. 비상주 상담하러 갔다가 상주 계약하고 싶어졌네요. 1인실 공간도 넓고 상담도 친절하셨습니다.</blockquote>
+          <p class="who"><b>부엉이6365</b><i>네이버 플레이스 · 비상주 상담</i></p>
         </article>
         <article class="rev reveal">
-          <p class="stars" aria-label="별점 5점">★★★★★</p>
-          <blockquote>친절하고 깨끗해서 계속 이용하게 되네요~</blockquote>
-          <p class="who"><b>tak****</b><i>네이버 플레이스 · 방문자 리뷰</i><span>2026.11.24</span><span>3번째 방문</span></p>
+          <div class="rev-top">
+            <span class="rev-tag">단골 이용자</span>
+            <p class="stars" aria-label="별점 5점">★★★★★</p>
+          </div>
+          <blockquote>제가 사용해본 공유오피스 가운데 최고입니다. 5호선 목동역 1분 거리에 입구·각 호실 2중 보안으로 안전하고 믿음이 가요. 책상도 모니터 2개 놓일 만큼 크고 개별 냉난방까지 구비돼 있습니다.</blockquote>
+          <p class="who"><b>소금인형41</b><i>네이버 예약 · 단골 전용 예약</i></p>
+        </article>
+        <article class="rev reveal">
+          <div class="rev-top">
+            <span class="rev-tag">입주상담</span>
+            <p class="stars" aria-label="별점 5점">★★★★★</p>
+          </div>
+          <blockquote>1인실 고정석으로 예약했는데, 방이 넓고 쾌적해서 만족했습니다! 의자도 시디즈 제품이라 맘에 들었고, 책상도 커서 일하기에 편했습니다.</blockquote>
+          <p class="who"><b>이상적 현실주의자63</b><i>네이버 예약 · 공유오피스 입주상담</i></p>
         </article>
       </div>
 
-      <div class="rev-sum reveal">
-        <span>네이버 플레이스 방문자 리뷰 <b>42건</b></span>
-        <span>네이버 예약 ‘공유오피스 입주상담’ 리뷰 <b>6건</b></span>
-        <span>2026-12-15 확인</span>
-      </div>
-      <p class="rev-note reveal">후기는 네이버에 등록된 원문을 그대로 인용했으며, 별점·방문일·방문 횟수는 네이버에 표기된 값입니다. 전문은 위의 ‘네이버에서 후기 전체 보기’에서 확인하실 수 있습니다.</p>
+      <p class="rev-note reveal">표시된 후기는 네이버 플레이스·네이버 예약에 실제로 등록된 후기입니다. 전문은 위의 ‘네이버에서 후기 전체 보기’에서 확인하실 수 있습니다.</p>
     </div>
   </section>
 
